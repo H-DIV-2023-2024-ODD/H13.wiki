@@ -2,7 +2,7 @@
 
 ## Name: Mahima Kamble
 
-## Mentor name: Sandeep
+## Mentor name: Sandeep Kudal
 
 ## Project name: Introduction to team
 

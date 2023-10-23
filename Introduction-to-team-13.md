@@ -9,3 +9,5 @@ Welcome to the H13 wiki!
 |2|Mahima Kamble|Hubli|sketch& sports|![mahima](https://github.com/H-DIV-2023-2024-ODD/H13/assets/145914907/e27d49d0-5746-4984-9839-dc435444e248)|
 |3|Neil Rego|Nanawadi|football|![neil](https://github.com/H-DIV-2023-2024-ODD/H13/assets/145914907/85f9e279-18fa-4ef3-a322-98b990e3d3d7)|
 |4|Sangamesh Sattikar|K kittur|Sports|
+
+

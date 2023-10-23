@@ -42,10 +42,16 @@
 ## 2.6 Concept Generation
 
 ### 2.6.1 Concept 1
+![1](https://github.com/H-DIV-2023-2024-ODD/H13/assets/146120042/72112414-1d9d-4864-9f0f-b85c344a0d21)
 
 ### 2.6.2 Concept 2
+![2](https://github.com/H-DIV-2023-2024-ODD/H13/assets/146120042/e6954ba9-fa24-40ff-97bf-7f29e0d94e2e)
 
 ### 2.6.3 Concept 3
+![3](https://github.com/H-DIV-2023-2024-ODD/H13/assets/146120042/e161f047-d8d3-4d02-a9d5-3532dc11de58)
+
 
 ### 2.6.4 Concept 4
+![4](https://github.com/H-DIV-2023-2024-ODD/H13/assets/146120042/dc5c20db-caab-4b19-b9f7-ab814efa11a7)
+
 
